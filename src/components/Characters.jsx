@@ -14,7 +14,7 @@ const characters = [
     desc: 'Cold, calculated, brilliant. Every contingency planned. He never enters the heist — he IS the heist.',
     color: '#8B0000',
     accent: '#C8102E',
-    img: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=400&q=80',
+    img: 'https://images.hindustantimes.com/img/2021/09/07/1600x900/4a938230-0ff4-11ec-a36f-3d0dd4efdef7_1631030814013.jpg',
     trait: 'IQ: Unmeasurable',
   },
   {
@@ -25,7 +25,7 @@ const characters = [
     desc: 'Impulsive, passionate, fearless. Her voice carries the story. Her heart drives the chaos.',
     color: '#8B0000',
     accent: '#C8102E',
-    img: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&q=80',
+    img: 'https://static.wikia.nocookie.net/money-heist/images/d/dd/MH_Part_3_Tokyo.jpg/revision/latest/scale-to-width-down/250?cb=20200313172009',
     trait: 'Risk Level: Maximum',
   },
   {
@@ -36,7 +36,7 @@ const characters = [
     desc: 'Ruthless, aristocratic, cruel with elegance. He rules inside the Mint with iron authority.',
     color: '#4a3000',
     accent: '#D4AF37',
-    img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=80',
+    img: 'https://upload.wikimedia.org/wikipedia/en/4/45/Berlin_%28Money_Heist%29.jpg',
     trait: 'Morality: Grey',
   },
   {
@@ -47,7 +47,7 @@ const characters = [
     desc: 'Fierce, warm, brilliant with a printer. She leads the printing operation and commands loyalty.',
     color: '#003a1a',
     accent: '#00c853',
-    img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80',
+    img: 'https://static.wikia.nocookie.net/money-heist/images/e/e2/MH_Part_3_Nairobi_Mask.jpg/revision/latest/scale-to-width-down/250?cb=20200313171656',
     trait: 'Specialty: Counterfeit',
   },
   {
@@ -58,7 +58,7 @@ const characters = [
     desc: 'Loud, charismatic, surprisingly tender. His distinctive laugh and love story add humanity.',
     color: '#1a0a00',
     accent: '#ff6d00',
-    img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80',
+    img: 'https://i.pinimg.com/736x/fb/34/a3/fb34a3e993f9c79a6431719480505416.jpg',
     trait: 'Laugh: Unmistakable',
   },
   {
@@ -69,7 +69,7 @@ const characters = [
     desc: 'Young, idealistic, the youngest of the crew. His love for Tokyo reshapes the entire mission.',
     color: '#00203a',
     accent: '#0091ea',
-    img: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&q=80',
+    img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGvKKKs1sMjYVKCD0Igj2BZ0WYVkAIiyLoIw&s',
     trait: 'Age: Youngest',
   },
 ];
